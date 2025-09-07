@@ -1,5 +1,6 @@
 
 declare -A folders=(
+    ["AI ChatBot"]="Prashant"
     ["Gamification_Habits"]="ayush"
     ["Peer_Support"]="ninad"
     ["Resource_Hub"]="arpita"
