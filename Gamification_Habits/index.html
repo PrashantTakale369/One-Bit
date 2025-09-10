@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase - Gamification & Habits</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="nav-container">
+            <div class="logo">
+                <img class="brand-logo" src="assets/logo.png" alt="App Logo" onerror="this.onerror=null;this.src='assets/logo.svg'">
+                <span>MindEase</span>
+            </div>
+            <nav class="nav-menu">
+                <a class="nav-link" href="#">Home</a>
+                <a class="nav-link" href="#">Features</a>
+                <a class="nav-link" href="#">Testimonials</a>
+            </nav>
+            <div class="auth-buttons">
+                <button class="btn-secondary">Login</button>
+                <button class="btn-primary">Sign Up</button>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <nav class="sidebar-nav">
+                <a href="#" class="sidebar-item"><i class="fas fa-home"></i><span>Student Dashboard</span></a>
+                <a href="#" class="sidebar-item"><i class="fas fa-clipboard-list"></i><span>Screening Tests</span></a>
+                <a href="#" class="sidebar-item"><i class="fas fa-robot"></i><span>AI Chatbot</span></a>
+                <a href="#" class="sidebar-item"><i class="fas fa-users"></i><span>Peer Support</span></a>
+                <a href="#" class="sidebar-item active"><i class="fas fa-gamepad"></i><span>Gamification & Habits</span></a>
+                <a href="#" class="sidebar-item"><i class="fas fa-book"></i><span>Resource Hub</span></a>
+            </nav>
+
+            <div class="logout-section">
+                <button class="logout-btn"><i class="fas fa-sign-out-alt"></i><span>Logout</span></button>
+            </div>
+        </aside>
+
+        <!-- Content -->
+        <main class="content">
+            <div class="page-header">
+                <h1>Your Wellness Journey</h1>
+                <p>Track your progress, earn rewards, and cultivate healthy habits.</p>
+            </div>
+
+            <!-- Progress Tabs -->
+            <section class="card progress-card">
+                <div class="tabs">
+                    <button class="tab active" data-tab="points">Points</button>
+                    <button class="tab" data-tab="streaks">Streaks</button>
+                    <button class="tab" data-tab="badges">Badges</button>
+                </div>
+                <!-- Points Panel -->
+                <div class="tab-panel" id="panel-points">
+                    <div class="progress-summary">
+                        <div class="trophy"><i class="fas fa-trophy"></i></div>
+                        <div class="points">
+                            <div class="points-value" id="pointsValue">1,250</div>
+                            <div class="points-label">Total Points</div>
+                            <div class="points-sub">You're doing great!</div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Streaks Panel -->
+                <div class="tab-panel hidden" id="panel-streaks">
+                    <div class="streaks">
+                        <div class="streak-tile">
+                            <div class="streak-count" id="streakCount">0</div>
+                            <div class="streak-label">Day Streak</div>
+                        </div>
+                        <div class="streak-meta">
+                            <div class="streak-fire"><i class="fas fa-fire"></i></div>
+                            <div>
+                                <div class="streak-tip">Complete all habits today to keep your streak alive.</div>
+                                <div class="streak-sub" id="streakSub">Today's progress: 0/5</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-panel hidden" id="panel-badges">
+                    <div class="badge-grid" id="badgeGrid">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Analytics -->
+            <section class="grid two">
+                <div class="card">
+                    <div class="card-title">Weekly Habits Completed</div>
+                    <canvas id="habitsBar"></canvas>
+                    <div class="chart-summary" id="habitsSummary">
+                        <div class="stat"><span class="label">Total</span><span class="value" id="habitsTotal">0</span></div>
+                        <div class="stat"><span class="label">Best Day</span><span class="value" id="habitsBest">—</span></div>
+                        <div class="stat"><span class="label">Avg/Day</span><span class="value" id="habitsAvg">0</span></div>
+                    </div>
+                    <ul class="perday-list" id="habitsPerDay"></ul>
+                </div>
+                <div class="card">
+                    <div class="card-title">Weekly Mood Trend</div>
+                    <canvas id="moodLine"></canvas>
+                    <div class="chart-summary" id="moodSummary">
+                        <div class="stat"><span class="label">Weekly Avg</span><span class="value" id="moodAvg">0</span></div>
+                        <div class="stat"><span class="label">Peak</span><span class="value" id="moodPeak">—</span></div>
+                        <div class="stat"><span class="label">Trend</span><span class="value" id="moodTrend">—</span></div>
+                    </div>
+                    <ul class="perday-list" id="moodPerDay"></ul>
+                </div>
+            </section>
+
+            <!-- Habits + Reminders -->
+            <section class="grid two">
+                <div class="card">
+                    <div class="card-title">Cultivate Well-being</div>
+                    <ul class="habit-list" id="habitList">
+                        <li><label><input type="checkbox"> Meditate for 10 minutes</label></li>
+                        <li><label><input type="checkbox"> Journal about feelings</label></li>
+                        <li><label><input type="checkbox"> Take a mindful walk</label></li>
+                        <li><label><input type="checkbox"> Connect with a friend</label></li>
+                        <li><label><input type="checkbox"> Read an inspiring book</label></li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <div class="card-title">Gentle Reminders</div>
+                    <ul class="reminders">
+                        <li><i class="far fa-circle-check"></i> Remember to take a deep breath before your next task.</li>
+                        <li><i class="far fa-circle-check"></i> Schedule your self-care time; it's essential!</li>
+                        <li><i class="far fa-circle-check"></i> Reach out to someone if you need to talk.</li>
+                        <li><i class="far fa-circle-check"></i> Celebrate small wins, they add up!</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-brand"><img src="assets/logo.png" alt="logo" onerror="this.onerror=null;this.src='assets/logo.svg'"> <span>MindEase</span></div>
+            <div class="footer-links">
+                <a href="#">Quick Links</a>
+                <a href="#">Support</a>
+                <a href="#">Legal</a>
+            </div>
+            <div class="footer-icons">
+                <i class="fab fa-facebook-f"></i>
+                <i class="fab fa-twitter"></i>
+                <i class="fab fa-instagram"></i>
+                <i class="fab fa-linkedin-in"></i>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
