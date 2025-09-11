@@ -1,0 +1,14 @@
+{
+    "name": "screening-tests-app",
+    "version": "1.0.0",
+    "description": "Mental wellness screening tests application",
+    "scripts": {
+        "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+        "frontend": "cd frontend && npm start",
+        "backend": "cd backend && npm start",
+        "install-all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
