@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import './App.css';
 
 function App() {
@@ -8,6 +8,18 @@ function App() {
     const [currentQuestion, setCurrentQuestion] = useState(0);
     const [results, setResults] = useState(null);
     const [loading, setLoading] = useState(false);
+    const [theme, setTheme] = useState('light');
+
+    useEffect(() => {
+        // Initialize theme on component mount
+        document.documentElement.setAttribute('data-theme', 'light');
+    }, []);
+
+    const toggleTheme = () => {
+        const newTheme = theme === 'light' ? 'dark' : 'light';
+        setTheme(newTheme);
+        document.documentElement.setAttribute('data-theme', newTheme);
+    };
 
     const startTest = async (testType) => {
         setLoading(true);
@@ -139,6 +151,9 @@ function App() {
                         <a href="#" className="nav-link active">Testimonials</a>
                     </nav>
                     <div className="auth-buttons">
+                        <button className="theme-toggle" onClick={toggleTheme}>
+                            {theme === 'light' ? '🌙 Dark Mode' : '☀️ Light Mode'}
+                        </button>
                         <button className="login-btn">Login</button>
                         <button className="signup-btn">Sign Up</button>
                     </div>
