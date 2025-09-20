@@ -11,7 +11,7 @@ export default async function Home() {
 						href="/"
 						className="text-white font-medium hover:text-black transition"
 					>
-						Home
+						Ho
 					</a>
 					<a
 						href="/features"
