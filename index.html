@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>MindEase - Resource Hub</title>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <nav class="sidebar-nav">
+  <!-- Highlight indicator -->
+  <div class="sidebar-highlight" id="sidebarHighlight"></div>
+
+  <a href="#" class="sidebar-item"><i class="fas fa-home"></i><span>Student Dashboard</span></a>
+  <a href="#" class="sidebar-item"><i class="fas fa-clipboard-list"></i><span>Screening Tests</span></a>
+  <a href="#" class="sidebar-item"><i class="fas fa-robot"></i><span>AI Chatbot</span></a>
+  <a href="#" class="sidebar-item"><i class="fas fa-users"></i><span>Peer Support</span></a>
+  <a href="#" class="sidebar-item"><i class="fas fa-gamepad"></i><span>Gamification</span></a>
+  <a href="#" class="sidebar-item active"><i class="fas fa-book"></i><span>Resource Hub</span></a>
+</nav>
+
+    <div>
+      <button class="theme-toggle" id="themeToggle"><i class="fas fa-adjust"></i> Theme</button>
+      <button class="logout-btn"><i class="fas fa-sign-out-alt"></i>Logout</button>
+      
+    </div>
+  </aside>
+
+  <!-- Main -->
+  <main class="main-container">
+    <div class="resource-header">
+      <h1>Resource Hub</h1>
+      <p>Curated collection of videos, articles, and guides to support your mental wellness journey.</p>
+    </div>
+    <div class="search-filter-section">
+      <div class="search-box">
+        <i class="fas fa-search search-icon"></i>
+        <input type="text" id="searchInput" class="search-input" placeholder="Search resources..."/>
+      </div>
+      <select id="categoryFilter" class="filter-dropdown">
+        <option value="all">All Categories</option>
+        <option value="anxiety">Anxiety</option>
+        <option value="depression">Depression</option>
+        <option value="stress">Stress</option>
+        <option value="sleep">Sleep</option>
+        <option value="focus">Focus</option>
+        <option value="mindfulness">Mindfulness</option>
+      </select>
+      <select id="typeFilter" class="filter-dropdown">
+        <option value="all">All Types</option>
+        <option value="video">Videos</option>
+        <option value="article">Articles</option>
+        <option value="audio">Audio</option>
+        <option value="guide">Guides</option>
+      </select>
+    </div>
+
+    <!-- Categories -->
+    <div class="resource-categories" id="resourceCategories">
+      <!-- Anxiety -->
+      <div class="category-card" data-category="anxiety">
+        <div class="category-header"><div class="category-icon anxiety"><i class="fas fa-heart"></i></div><div><div class="category-title">Anxiety Management</div><div class="category-count">12 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="video"><div class="resource-details"><h4>5-Minute Anxiety Relief Techniques</h4><div class="resource-meta">Video • 5 min • Dr. Sarah Chen</div></div><button class="action-btn" onclick="openResource('video','anxiety1')"><i class="fas fa-play"></i></button></div>
+          <div class="resource-item" data-type="article"><div class="resource-details"><h4>Understanding Panic Attacks</h4><div class="resource-meta">Article • 8 min • MindEase Team</div></div><button class="action-btn" onclick="openResource('article','anxiety2')"><i class="fas fa-eye"></i></button></div>
+        </div>
+      </div>
+
+      <!-- Depression -->
+      <div class="category-card" data-category="depression">
+        <div class="category-header"><div class="category-icon depression"><i class="fas fa-sun"></i></div><div><div class="category-title">Depression Support</div><div class="category-count">8 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="guide"><div class="resource-details"><h4>Daily Mood Tracking Guide</h4><div class="resource-meta">Guide • 15 min • Dr. Michael Torres</div></div><button class="action-btn" onclick="openResource('guide','dep1')"><i class="fas fa-book-open"></i></button></div>
+          <div class="resource-item" data-type="video"><div class="resource-details"><h4>Building Positive Habits</h4><div class="resource-meta">Video • 12 min • Wellness Academy</div></div><button class="action-btn" onclick="openResource('video','dep2')"><i class="fas fa-play"></i></button></div>
+        </div>
+      </div>
+
+      <!-- Stress -->
+      <div class="category-card" data-category="stress">
+        <div class="category-header"><div class="category-icon stress"><i class="fas fa-leaf"></i></div><div><div class="category-title">Stress Relief</div><div class="category-count">15 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="video"><div class="resource-details"><h4>Progressive Muscle Relaxation</h4><div class="resource-meta">Video • 20 min • Relaxation Pro</div></div><button class="action-btn" onclick="openResource('video','stress1')"><i class="fas fa-play"></i></button></div>
+          <div class="resource-item" data-type="article"><div class="resource-details"><h4>Exam Stress Management</h4><div class="resource-meta">Article • 6 min • Student Success</div></div><button class="action-btn" onclick="openResource('article','stress2')"><i class="fas fa-eye"></i></button></div>
+        </div>
+      </div>
+
+      <!-- Sleep -->
+      <div class="category-card" data-category="sleep">
+        <div class="category-header"><div class="category-icon sleep"><i class="fas fa-moon"></i></div><div><div class="category-title">Sleep Improvement</div><div class="category-count">10 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="audio"><div class="resource-details"><h4>Sleep Stories for Students</h4><div class="resource-meta">Audio • 30 min • Dream Sounds</div></div><button class="action-btn" onclick="openResource('audio','sleep1')"><i class="fas fa-headphones"></i></button></div>
+          <div class="resource-item" data-type="guide"><div class="resource-details"><h4>Better Sleep Hygiene Guide</h4><div class="resource-meta">Guide • 10 min • Sleep Foundation</div></div><button class="action-btn" onclick="openResource('guide','sleep2')"><i class="fas fa-book-open"></i></button></div>
+        </div>
+      </div>
+
+      <!-- Focus -->
+      <div class="category-card" data-category="focus">
+        <div class="category-header"><div class="category-icon focus"><i class="fas fa-bullseye"></i></div><div><div class="category-title">Focus & Concentration</div><div class="category-count">9 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="video"><div class="resource-details"><h4>Pomodoro Technique Masterclass</h4><div class="resource-meta">Video • 18 min • Focus Academy</div></div><button class="action-btn" onclick="openResource('video','focus1')"><i class="fas fa-play"></i></button></div>
+          <div class="resource-item" data-type="article"><div class="resource-details"><h4>Digital Detox for Better Focus</h4><div class="resource-meta">Article • 7 min • Tech Wellness</div></div><button class="action-btn" onclick="openResource('article','focus2')"><i class="fas fa-eye"></i></button></div>
+        </div>
+      </div>
+
+      <!-- Mindfulness -->
+      <div class="category-card" data-category="mindfulness">
+        <div class="category-header"><div class="category-icon mindfulness"><i class="fas fa-om"></i></div><div><div class="category-title">Mindfulness & Meditation</div><div class="category-count">14 resources</div></div></div>
+        <div class="category-resources">
+          <div class="resource-item" data-type="audio"><div class="resource-details"><h4>10-Minute Morning Meditation</h4><div class="resource-meta">Audio • 10 min • Mindful Moments</div></div><button class="action-btn" onclick="openResource('audio','mind1')"><i class="fas fa-headphones"></i></button></div>
+          <div class="resource-item" data-type="guide"><div class="resource-details"><h4>Mindfulness for Beginners</h4><div class="resource-meta">Guide • 20 min • Zen Masters</div></div><button class="action-btn" onclick="openResource('guide','mind2')"><i class="fas fa-book-open"></i></button></div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Modal -->
+  <div class="modal" id="resourceModal">
+    <div class="modal-content">
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+      <h2 id="modalTitle">Resource</h2>
+      <div id="modalBody">Loading...</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
