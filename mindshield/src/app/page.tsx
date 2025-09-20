@@ -4,40 +4,40 @@ export default async function Home() {
             {/* Header */}
             <header className="bg-sky-300 border-b border-slate-200 px-8 h-[70px] flex items-center justify-between sticky top-0 z-50">
                 <div className="flex items-center gap-2 text-2xl font-bold text-white">
-                    <span className="text-3xl">❄</span> MindSheild
+                    <span className="text-3xl">❄</span> MindShield
                 </div>
                 <nav className="flex gap-8">
-                    <a href="#" className="text-white font-medium hover:text-black transition">Home</a>
-                    <a href="#" className="text-white font-medium hover:text-black transition">Features</a>
-                    <a href="#" className="text-white font-medium hover:text-black transition">Testimonials</a>
+                    <a href="/" className="text-white font-medium hover:text-black transition">Home</a>
+                    <a href="/features" className="text-white font-medium hover:text-black transition">Features</a>
+                    <a href="/testimonials" className="text-white font-medium hover:text-black transition">Testimonials</a>
                 </nav>
                 <div className="flex gap-4">
-                    <a href="#" className="px-4 py-2 rounded bg-blue-100 text-black border border-slate-300 font-medium hover:bg-blue-200 transition">Login</a>
-                    <a href="#" className="px-4 py-2 rounded bg-cyan-100 text-slate-900 font-medium hover:bg-cyan-200 transition">Sign Up</a>
+                    <a href="/login" className="px-4 py-2 rounded bg-blue-100 text-black border border-slate-300 font-medium hover:bg-blue-200 transition">Login</a>
+                    <a href="/signup" className="px-4 py-2 rounded bg-cyan-100 text-slate-900 font-medium hover:bg-cyan-200 transition">Sign Up</a>
                 </div>
             </header>
 
             {/* Sidebar */}
             <aside className="fixed left-0 top-[70px] w-60 h-[calc(100vh-70px)] bg-white border-r border-slate-200 py-6 flex flex-col">
-                <a href="#" className="flex items-center gap-3 px-6 py-3 text-blue-600 font-medium bg-blue-50 border-r-4 border-blue-500 rounded-r-lg mb-1">
+                <a href="/dashboard" className="flex items-center gap-3 px-6 py-3 text-blue-600 font-medium bg-blue-50 border-r-4 border-blue-500 rounded-r-lg mb-1">
                     <span>🏠</span> Student Dashboard
                 </a>
-                <a href="#" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
+                <a href="/screening-tests" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
                     <span>📋</span> Screening Tests
                 </a>
-                <a href="#" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
+                <a href="/ai-chatbot" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
                     <span>🤖</span> AI Chatbot
                 </a>
-                <a href="#" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
+                <a href="/peer-support" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
                     <span>👥</span> Peer Support
                 </a>
-                <a href="#" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
+                <a href="/gamification-habits" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
                     <span>📊</span> Gamification & Habits
                 </a>
-                <a href="#" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
+                <a href="/resource-hub" className="sidebar-item px-6 py-3 flex items-center gap-3 text-slate-500 font-medium hover:bg-slate-100 hover:text-blue-600 rounded-r-lg mb-1">
                     <span>📚</span> Resource Hub
                 </a>
-                <a href="#" className="mt-auto mx-4 mb-2 bg-red-500 text-white py-3 rounded-lg text-center font-medium hover:bg-red-600 transition">
+                <a href="/logout" className="mt-auto mx-4 mb-2 bg-red-500 text-white py-3 rounded-lg text-center font-medium hover:bg-red-600 transition">
                     <span>⬅</span> Logout
                 </a>
             </aside>
@@ -120,15 +120,15 @@ export default async function Home() {
             {/* Footer */}
             <footer className="ml-60 bg-white border-t border-slate-200 px-8 py-6 flex justify-between items-center">
                 <div className="flex gap-8">
-                    <a href="#" className="text-slate-500 text-sm hover:text-blue-600">Quick Links</a>
-                    <a href="#" className="text-slate-500 text-sm hover:text-blue-600">Support</a>
-                    <a href="#" className="text-slate-500 text-sm hover:text-blue-600">Legal</a>
+                    <a href="/quick-links" className="text-slate-500 text-sm hover:text-blue-600">Quick Links</a>
+                    <a href="/support" className="text-slate-500 text-sm hover:text-blue-600">Support</a>
+                    <a href="/legal" className="text-slate-500 text-sm hover:text-blue-600">Legal</a>
                 </div>
                 <div className="flex gap-4">
-                    <a href="#" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">📘</a>
-                    <a href="#" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">🐦</a>
-                    <a href="#" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">📷</a>
-                    <a href="#" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">💼</a>
+                    <a href="/about" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">📘</a>
+                    <a href="/blog" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">🐦</a>
+                    <a href="/gallery" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">📷</a>
+                    <a href="/contact" className="w-8 h-8 rounded-full bg-slate-100 flex items-center justify-center text-slate-500 hover:bg-slate-900 hover:text-white transition">💼</a>
                 </div>
             </footer>
         </div>
