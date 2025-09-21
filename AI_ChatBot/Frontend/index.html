@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MindEase AI Chatbot</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- NEW: Global Header - This will appear on all pages -->
+    <header class="global-header">
+        <div class="logo">MindEase</div>
+        <nav class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="#features">Features</a>
+            <a href="#testimonials">Testimonials</a>
+        </nav>
+        <div class="auth-buttons">
+            <button class="login-btn">Login</button>
+            <button class="signup-btn">Sign Up</button>
+        </div>
+    </header>
+
+    <!-- NEW: Page Container to wrap sidebar and main content -->
+    <div class="page-container">
+        <nav class="sidebar">
+            <a href="#" class="nav-item">
+                <div class="nav-icon icon-dashboard"></div>
+                Student Dashboard
+            </a>
+            <a href="#" class="nav-item">
+                <div class="nav-icon icon-screening"></div>
+                Screening Tests
+            </a>
+            <a href="#" class="nav-item active">
+                <div class="nav-icon icon-chatbot"></div>
+                AI Chatbot
+            </a>
+            <a href="#" class="nav-item">
+                <div class="nav-icon icon-peer"></div>
+                Peer Support
+            </a>
+            <a href="#" class="nav-item">
+                <div class="nav-icon icon-gamification"></div>
+                Gamification & Habits
+            </a>
+            <a href="#" class="nav-item">
+                <div class="nav-icon icon-resource"></div>
+                Resource Hub
+            </a>
+            <button class="logout-btn">→ Logout</button>
+        </nav>
+
+        <div class="main-content">
+            <!-- REMOVED: The old header section that was inside main-content -->
+            
+            <div class="chat-container">
+                <div class="chat-header">
+                    <h1 class="chat-title">MindEase AI Chatbot</h1>
+                    <p class="chat-subtitle">Your safe and private space for immediate support.</p>
+                </div>
+
+                <div class="chat-messages">
+                    <div class="message">
+                        <div class="bot-avatar">🤖</div>
+                        <div class="message-content">
+                            <p>Hello there! I'm MindEase Bot. How are you feeling today?</p>
+                            
+                            <div class="quick-responses">
+                                <!-- UPDATED: Added more quick response buttons with emojis -->
+                                <button class="quick-btn">😰 I feel anxious</button>
+                                <button class="quick-btn">😴 I can't sleep</button>
+                                <button class="quick-btn">💬 I need to talk</button>
+                                <button class="quick-btn">😵 Feeling overwhelmed</button>
+                                <button class="quick-btn">⚠️ Stress management tips</button>
+                                <button class="quick-btn">🎯 How to focus better</button>
+                                <button class="quick-btn">😢 I feel lonely</button>
+                                <button class="quick-btn">💪 Need motivation</button>
+                            </div>
+
+                            <!-- REMOVED: Action buttons from here, now in popup -->
+                        </div>
+                    </div>
+                    
+                    <!-- NEW: Added second bot message -->
+                    <div class="message">
+                        <div class="bot-avatar">🤖</div>
+                        <div class="message-content">
+                            <p>Hello! I'm MindEase Bot, your supportive companion. 😊 I'm here to provide a safe, judgment-free space where you can share what's on your mind. How are you feeling today?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="chat-input-container">
+                    <input type="text" class="chat-input" placeholder="Type your message..." />
+                    <button class="plus-btn" id="plusBtn">+</button>
+                    <button class="send-btn">➤</button>
+                </div>
+
+                <!-- NEW: Action Popup Modal -->
+                <div class="action-popup" id="actionPopup">
+                    <div class="popup-overlay"></div>
+                    <div class="popup-content">
+                        <div class="popup-header">
+                            <h3>Need Help?</h3>
+                            <button class="popup-close" id="popupClose">×</button>
+                        </div>
+                        <div class="popup-body">
+                            <button class="popup-action-btn talk-counselor">
+                                <span class="btn-icon">👨‍⚕️</span>
+                                <span class="btn-text">Talk to Counsellor</span>
+                            </button>
+                            <button class="popup-action-btn call-helpline">
+                                <span class="btn-icon">📞</span>
+                                <span class="btn-text">Call Helpline</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
