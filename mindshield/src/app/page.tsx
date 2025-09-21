@@ -99,60 +99,60 @@ export default async function Home() {
 					</p>
 				</section>
 
-				<section>
-					<h2 className="text-2xl font-bold text-slate-900 mb-6">
-						Quick Access
-					</h2>
-					<div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-12">
-						<div className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
-							<div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-blue-100 text-blue-600">
-								🩺
-							</div>
-							<h3 className="font-semibold text-lg mb-1">Screening Tests</h3>
-							<p className="text-slate-500 text-sm text-center">
-								Assess your mental well-being with quick tests.
-							</p>
-						</div>
-						<div className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
-							<div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-indigo-100 text-indigo-600">
-								🧠
-							</div>
-							<h3 className="font-semibold text-lg mb-1">AI Chatbot</h3>
-							<p className="text-slate-500 text-sm text-center">
-								Get instant support and guidance from our AI.
-							</p>
-						</div>
-						<div className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
-							<div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-green-100 text-green-600">
-								💚
-							</div>
-							<h3 className="font-semibold text-lg mb-1">Buddy Support</h3>
-							<p className="text-slate-500 text-sm text-center">
-								Connect anonymously with peers for mutual support.
-							</p>
-						</div>
-						<div className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
-							<div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-yellow-100 text-yellow-600">
-								🎯
-							</div>
-							<h3 className="font-semibold text-lg mb-1">Habit Tracker</h3>
-							<p className="text-slate-500 text-sm text-center">
-								Build positive habits and track your progress.
-							</p>
-						</div>
-						<div className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
-							<div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-pink-100 text-pink-600">
-								⭐
-							</div>
-							<h3 className="font-semibold text-lg mb-1">
-								Gamification Progress
-							</h3>
-							<p className="text-slate-500 text-sm text-center">
-								View your points, streaks, and collected badges.
-							</p>
-						</div>
-					</div>
-				</section>
+                <section>
+                    <h2 className="text-2xl font-bold text-slate-900 mb-6">
+                        Quick Access
+                    </h2>
+                    <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-6 mb-12">
+                        <a href="/screening-tests" className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
+                            <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-blue-100 text-blue-600">
+                                🩺
+                            </div>
+                            <h3 className="font-semibold text-lg mb-1" >Screening Tests</h3>
+                            <p className="text-slate-500 text-sm text-center">
+                                Assess your mental well-being with quick tests.
+                            </p>
+                        </a>
+                        <a href="/ai-chatbot" className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
+                            <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-indigo-100 text-indigo-600">
+                                🧠
+                            </div>
+                            <h3 className="font-semibold text-lg mb-1">AI Chatbot</h3>
+                            <p className="text-slate-500 text-sm text-center">
+                                Get instant support and guidance from our AI.
+                            </p>
+                        </a>
+                        <a href="/peer-support" className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
+                            <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-green-100 text-green-600">
+                                💚
+                            </div>
+                            <h3 className="font-semibold text-lg mb-1">Buddy Support</h3>
+                            <p className="text-slate-500 text-sm text-center">
+                                Connect anonymously with peers for mutual support.
+                            </p>
+                        </a>
+                        <a href="/gamification-habits" className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
+                            <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-yellow-100 text-yellow-600">
+                                🎯
+                            </div>
+                            <h3 className="font-semibold text-lg mb-1">Habit Tracker</h3>
+                            <p className="text-slate-500 text-sm text-center">
+                                Build positive habits and track your progress.
+                            </p>
+                        </a>
+                        <a href="/gamification-habits" className="bg-white rounded-xl p-6 border border-slate-200 hover:shadow-lg transition cursor-pointer flex flex-col items-center">
+                            <div className="w-12 h-12 rounded-lg flex items-center justify-center mb-4 text-2xl bg-pink-100 text-pink-600">
+                                ⭐
+                            </div>
+                            <h3 className="font-semibold text-lg mb-1">
+                                Gamification Progress
+                            </h3>
+                            <p className="text-slate-500 text-sm text-center">
+                                View your points, streaks, and collected badges.
+                            </p>
+                        </a>
+                    </div>
+                </section>
 
 				<section>
 					<h2 className="text-2xl font-bold text-slate-900 mb-6">
